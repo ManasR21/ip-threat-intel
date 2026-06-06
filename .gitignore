@@ -1,0 +1,6 @@
+.env
+__pycache__/
+myenv/
+*.pyc
+threat_intel.db
+.DS_Store
